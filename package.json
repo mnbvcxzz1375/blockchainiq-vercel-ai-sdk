@@ -1,0 +1,43 @@
+{
+  "name": "blockchainiq-vercel-ai-sdk",
+  "version": "1.0.0",
+  "description": "Production Vercel AI SDK tools and Risk-Gated Market Desk for the Blockchain IQ x402 v2 crypto data API (pay-per-call USDC on Base, zero API keys)",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./client": "./src/client.js",
+    "./tools": "./src/tools.js",
+    "./risk-gate": "./src/risk-gate.js"
+  },
+  "bin": {
+    "biq-desk": "./src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "demo:free": "node examples/free-smoke.js",
+    "demo:paid": "node examples/paid-brief.js",
+    "demo:desk": "node examples/risk-desk-agent.js"
+  },
+  "keywords": [
+    "vercel-ai-sdk",
+    "ai-sdk",
+    "x402",
+    "blockchain-iq",
+    "usdc",
+    "base",
+    "crypto-data",
+    "ai-agents"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "dependencies": {
+    "@x402/evm": "^2.0.0",
+    "@x402/fetch": "^2.0.0",
+    "ai": "^4.3.0",
+    "viem": "^2.21.0",
+    "zod": "^3.24.0"
+  }
+}
